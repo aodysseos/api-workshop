@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Aurora Wireless Headphones",
+    "description": "Over-ear noise-cancelling headphones with 30h battery life.",
+    "price": 199.99,
+    "category": "audio",
+    "image": "https://placehold.co/300x200?text=Headphones",
+    "stock": 12
+  },
+  {
+    "id": 2,
+    "name": "Pulse Bluetooth Speaker",
+    "description": "Compact waterproof speaker with deep bass.",
+    "price": 59.99,
+    "category": "audio",
+    "image": "https://placehold.co/300x200?text=Speaker",
+    "stock": 30
+  },
+  {
+    "id": 3,
+    "name": "Nimbus Mechanical Keyboard",
+    "description": "Hot-swappable mechanical keyboard with RGB backlight.",
+    "price": 129.0,
+    "category": "accessories",
+    "image": "https://placehold.co/300x200?text=Keyboard",
+    "stock": 18
+  },
+  {
+    "id": 4,
+    "name": "Glide Wireless Mouse",
+    "description": "Ergonomic mouse with silent clicks and long battery.",
+    "price": 39.5,
+    "category": "accessories",
+    "image": "https://placehold.co/300x200?text=Mouse",
+    "stock": 45
+  },
+  {
+    "id": 5,
+    "name": "Vista 27\" 4K Monitor",
+    "description": "27-inch UHD monitor with USB-C and HDR support.",
+    "price": 329.99,
+    "category": "displays",
+    "image": "https://placehold.co/300x200?text=Monitor",
+    "stock": 8
+  },
+  {
+    "id": 6,
+    "name": "Lumen LED Desk Lamp",
+    "description": "Dimmable desk lamp with adjustable color temperature.",
+    "price": 24.99,
+    "category": "office",
+    "image": "https://placehold.co/300x200?text=Lamp",
+    "stock": 60
+  },
+  {
+    "id": 7,
+    "name": "Charge Hub USB-C Dock",
+    "description": "7-in-1 USB-C hub with HDMI, ethernet and card reader.",
+    "price": 49.99,
+    "category": "accessories",
+    "image": "https://placehold.co/300x200?text=USB+Hub",
+    "stock": 25
+  },
+  {
+    "id": 8,
+    "name": "Focus 1080p Webcam",
+    "description": "Full-HD webcam with autofocus and built-in mic.",
+    "price": 69.99,
+    "category": "displays",
+    "image": "https://placehold.co/300x200?text=Webcam",
+    "stock": 15
+  }
+]
